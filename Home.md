@@ -7,4 +7,7 @@ APIs:
 - POST /authorize/login
   {"email":"this@example.com","password":"gibberish"}
   expect back: {"token":"xxxxx"}
- 
+
+- POST /authorize/register
+  {"email|":"","name":"","type":"","identifier":""}
+  expect back: {"results":{"id":xx}} OR {"error":{"key":"value"}}
