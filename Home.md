@@ -16,5 +16,9 @@ APIs:
   {"registerConfirmToken":"xasdafa","password":"Xfactor1"}
   - Password Validations: minimum 8 characters, one uppercase, one lowercase, one digit
 
+- GET /entities
+- GET /watchers/{id}
+- POST /watchers/debtors/save
+  {"email":"asd","name":"asdf","identifier":"asdfgh","role":"Notifier"}
 
 Register email has a backlink to http://77.81.165.2:8180#confirmRegister?registerConfirmToken={{ registerConfirmToken }}
