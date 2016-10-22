@@ -12,7 +12,7 @@ APIs:
   {"email|":"","name":"","type":"","identifier":""}
   expect back: {"results":{"id":xx}} OR {"error":{"key":"value"}}
 
-- POST /authorize/register/confirm
+- PUT /authorize/register/confirm
   {"registerConfirmToken":"xasdafa","password":"Xfactor1"}
   - Password Validations: minimum 8 characters, one uppercase, one lowercase, one digit
 
