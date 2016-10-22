@@ -1,6 +1,6 @@
 Welcome to the challenge-he-got-money-alert wiki!
 
-BASE API URL: http://77.81.165.2/api/app.php [/app_dev.php for visual crashes]
+BASE API URL: http://77.81.165.2:8081/api/app.php [/app_dev.php for visual crashes]
 
 APIs:
 
