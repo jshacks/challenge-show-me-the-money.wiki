@@ -31,5 +31,3 @@ APIs:
 
 - POST /watchers/debts/save
   watcher save new Debt for Debtor
-
-- 
