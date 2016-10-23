@@ -11,14 +11,25 @@ APIs:
 - POST /authorize/register
   {"email|":"","name":"","type":"","identifier":""}
   expect back: {"results":{"id":xx}} OR {"error":{"key":"value"}}
+  
+  Register email has a backlink to http://77.81.165.2:8180#confirmRegister?registerConfirmToken={{ registerConfirmToken }}
 
 - PUT /authorize/register/confirm
   {"registerConfirmToken":"xasdafa","password":"Xfactor1"}
   - Password Validations: minimum 8 characters, one uppercase, one lowercase, one digit
 
 - GET /entities
-- GET /watchers/{id}
-- POST /watchers/debtors/save
-  {"email":"asd","name":"asdf","identifier":"asdfgh","role":"Notifier"}
 
-Register email has a backlink to http://77.81.165.2:8180#confirmRegister?registerConfirmToken={{ registerConfirmToken }}
+- GET /watchers/{id}
+  all general info for watchers (including formated debtors and debts)
+
+- GET /notifiers/{id}
+  all general info for watchers (including formated debtors and debts)
+
+- POST /watchers/debtors/save
+  watcher save new Debtor
+
+- POST /watchers/debts/save
+  watcher save new Debt for Debtor
+
+- 
